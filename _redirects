@@ -1,0 +1,22 @@
+# פרוקסי בלי מפתח ל-Netlify (נפרס עם התיקייה). עוקף CORS עבור מקורות ציבוריים. אין כאן מפתחות.
+# אותה כתובת /api/up/<שם>/... כמו בשרת Node, ולכן האפליקציה משתמשת בהם אוטומטית.
+/api/up/gnews/*  https://news.google.com/:splat  200
+/api/up/overpass/*  https://overpass-api.de/:splat  200
+/api/up/overpassk/*  https://overpass.kumi.systems/:splat  200
+/api/up/overpassp/*  https://overpass.private.coffee/:splat  200
+/api/up/gdelt/*  https://api.gdeltproject.org/:splat  200
+/api/up/loc/*  https://www.loc.gov/:splat  200
+/api/up/oam/*  https://api.openaerialmap.org/:splat  200
+/api/up/kartaview/*  https://api.openstreetcam.org/:splat  200
+/api/up/openverse/*  https://api.openverse.org/:splat  200
+/api/up/ia/*  https://archive.org/:splat  200
+/api/up/gbif/*  https://api.gbif.org/:splat  200
+/api/up/panoramax/*  https://api.panoramax.xyz/:splat  200
+/api/up/gdacs/*  https://www.gdacs.org/:splat  200
+/api/up/bing/*  https://www.bing.com/:splat  200
+/api/up/reddit/*  https://www.reddit.com/:splat  200
+/api/up/bsky/*  https://public.api.bsky.app/:splat  200
+/api/up/mastodon/*  https://mastodon.social/:splat  200
+/api/up/opensky/*  https://opensky-network.org/:splat  200
+/api/up/tme/*  https://t.me/:splat  200
+/api/up/europeana/*  https://api.europeana.eu/:splat  200
